@@ -1,0 +1,9 @@
+{
+  "name": "frec-typescript-package",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node dist/tests/run.js"
+  }
+}
